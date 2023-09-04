@@ -1,3 +1,3 @@
 Welcome to the self-improvement wiki!
 
-![成长路径](https://github.com/Adaicon/self-improvement/commit/49b5e542f2109e2f253adf7640245cfdbb4652c2)
+![](https://github.com/Adaicon/self-improvement/blob/main/%E6%88%AA%E5%B1%8F2023-09-04%2021.47.00.png)
